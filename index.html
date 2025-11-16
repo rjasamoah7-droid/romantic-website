@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>I Miss You</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom, #f3e5f5, #ffffff);
+      color: #4b0082;
+      text-align: center;
+      animation: fadeIn 2s ease-in;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    header {
+      padding: 2rem;
+      background-color: #d8bfd8;
+      animation: slideDown 1.5s ease-out;
+    }
+
+    @keyframes slideDown {
+      from { transform: translateY(-50px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    p {
+      font-size: 1.2rem;
+      margin: 0.5rem 0;
+      animation: fadeInText 3s ease-in;
+    }
+
+    @keyframes fadeInText {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+      padding: 2rem;
+    }
+
+    .gallery img {
+      max-width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(75, 0, 130, 0.2);
+      transition: transform 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      padding: 1rem;
+      background-color: #f3e5f5;
+      font-size: 0.9rem;
+      animation: fadeIn 2s ease-in;
+    }
+  </style>
+
+  <script>
+    const password = "you are soo pretty";
+    const userInput = prompt("Enter the password to view this page:");
+    if (userInput !== password) {
+      alert("Sorry, that's not the correct password.");
+      document.body.innerHTML = "<h2 style='text-align:center; margin-top:50px;'>Access Denied 💔</h2>";
+    }
+  </script>
+</head>
+<body>
+  <header>
+    <h1>I Miss You</h1>
+    <p>I miss the walks, your smile, and your beautiful soul.</p>
+    <p>You’re so pretty — my heart aches in the sweetest way.</p>
+    <p>Every moment without you feels like a quiet sunset missing its glow.</p>
+    <p>I still hear your laughter in the wind, and I carry your warmth in my heart.</p>
+    <p>You are my peace, my joy, my forever — and I miss you more than words can say.</p>
+    <p>Even in silence, your memory speaks to me. Even in distance, your love holds me close.</p>
+    <p>I look at your pictures and feel the world soften. You are beauty, you are grace, you are mine.</p>
+  </header>
+
+  <audio autoplay loop>
+    <source src="https://www.bensound.com/bensound-music/bensound-love.mp3" type="audio/mpeg" />
+    Your browser does not support the audio element.
+  </audio>
+
+  <section class="gallery">
+    <img src="smile1.jpeg" alt="Her smile" />
+    <img src="walk1.jpeg" alt="A walk together" />
+    <img src="garden.jpeg" alt="Her beauty" />
+    <img src="selfie1.jpeg" alt="Her selfie indoors" />
+    <img src="selfie2.jpeg" alt="Her selfie with shadows" />
+    <img src="bouquet.jpeg" alt="Her garden pose" />
+    <img src="pinkoutfit.jpeg" alt="Pink outfit beside car" />
+    <img src="celebration.jpeg" alt="Joyful bouquet pose" />
+    <img src="sunhat.jpeg" alt="Relaxing outdoors with sunhat" />
+    <img src="patio.jpeg" alt="Patio moment" />
+    <img src="barpose.jpeg" alt="Bar elegance" />
+    <img src="pinkstreet.jpeg" alt="Street pose in pink" />
+    <img src="extra1.jpeg" alt="Extra image 1" />
+    <img src="extra2.jpeg" alt="Extra image 2" />
+  </section>
+
+  <footer>
+    Made with love 💜 Thinking of you always.
+  </footer>
+</body>
+</html>
